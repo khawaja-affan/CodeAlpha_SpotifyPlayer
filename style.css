@@ -1,0 +1,106 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: 'Orbitron', Arial, sans-serif;
+  color: #00ffff;
+}
+
+.player {
+  background: #1C1C1C;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px #00ffff44, 0 0 60px #00ffff33;
+  text-align: center;
+  width: 90%;
+  max-width: 1200px;
+  border: 2px solid #00ffff44;
+}
+
+h1 {
+  margin-bottom: 25px;
+  font-size: 2rem;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff55;
+}
+
+.tracks {
+  display: flex;
+  flex-direction: row;       /* Horizontal layout */
+  justify-content: flex-start;
+  gap: 25px;                 /* Space between tracks */
+  overflow-x: auto;          /* Scrollable if too wide */
+  padding: 10px 0;
+}
+
+.track {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 300px;         /* Same as iframe width */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.track:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffff77;
+}
+
+.track p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #00ffffaa;
+  text-align: center;
+}
+
+/* Optional: scrollbar styling */
+.tracks::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tracks::-webkit-scrollbar-thumb {
+  background: #00ffff44;
+  border-radius: 4px;
+}
+
+.tracks::-webkit-scrollbar-track {
+  background: #111;
+}
+.tracks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 tracks per row */
+  gap: 25px;                              /* spacing between tracks */
+  justify-items: center;
+  padding: 10px 0;
+}
+
+.track {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.track:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffff77;
+}
+.track p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #00ffffaa;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .track {
+    min-width: 250px;
+  }
+}
+@media (max-width: 400px) {
+  .track {
+    min-width: 200px;
+  }
+}
